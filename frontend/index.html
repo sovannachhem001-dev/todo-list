@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Todo List</h1>
+            <p>Organize your tasks and stay productive.</p>
+        </header>
+
+        <form id="todoForm">
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="Enter your task..."
+                required
+            >
+
+            <button type="submit" id="addBtn">
+                Add Task
+            </button>
+        </form>
+
+        <div class="todo-header">
+            <h2>My Tasks</h2>
+            <span id="taskCount">0 Tasks</span>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
